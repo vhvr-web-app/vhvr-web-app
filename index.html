@@ -310,7 +310,7 @@
         const payload = {
           ...(isTelegramMiniApp
             ? { initData: telegram.initData }
-            : { loginData: browserLoginData }),
+            : { telegramLogin: browserLoginData }),
           productId: productSelect.value,
           detail: orderDetail
         };
